@@ -31,6 +31,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="System Status | Rob Holdings">
   <meta name="twitter:description" content="Current service status for Rob Holdings infrastructure and self-hosted services.">
+  <link rel="stylesheet" href="footer.css">
 </head>
 
 <body>
@@ -110,12 +111,19 @@
     </section>
   </main>
 
-  <footer>
-    <div class="footer-inner">
-      <p>© 2026 Rob Holdings</p>
+  <footer class="rh-footer">
+  <div class="rh-footer__inner">
+    <p>© <span data-rh-year>2026</span> Rob Holdings</p>
+    <div class="rh-footer__links">
       <a href="https://www.robholdings.com/">robholdings.com ↗</a>
     </div>
-  </footer>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll("[data-rh-year]").forEach(function (year) {
+    year.textContent = new Date().getFullYear();
+  });
+</script>
   <script src="status.js"></script>
 </body>
 </html>
